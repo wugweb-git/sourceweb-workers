@@ -926,6 +926,18 @@ keywords_v2:
   sections: []
   queries:
   - GSR 864 animal experiments
+- id: 14
+  label: animal ngo near me
+  variants: []
+  roles:
+  - include
+  lang: en
+  searches:
+  - feed: gnews-kw-animal-ngo-near-me
+    q: animal ngo near me
+  categories: []
+  sections:
+  - aw_news
 - id: 47
   label: abc programme
   variants: []
@@ -997,6 +1009,34 @@ keywords_v2:
   categories:
   - policy-government
   sections: []
+- id: 141
+  label: animal ambulance number
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-animal-ambulance-number
+    q: animal ambulance number
+  categories:
+  - disaster-rescue
+  sections:
+  - aw_news
+- id: 143
+  label: cpcsea full form
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-cpcsea-full-form
+    q: cpcsea full form
+  categories:
+  - laws-rules
+  sections:
+  - aw_news
 - id: 145
   label: cpcsea
   variants:
@@ -1046,6 +1086,18 @@ keywords_v2:
   categories:
   - community-dogs
   sections: []
+- id: 233
+  label: veterinary hospital near me
+  variants: []
+  roles:
+  - include
+  lang: en
+  searches:
+  - feed: gnews-kw-veterinary-hospital-near-me
+    q: veterinary hospital near me
+  categories: []
+  sections:
+  - aw_news
 - id: 257
   label: world rabies day
   variants: []
@@ -1108,6 +1160,7 @@ keywords_v2:
     q: ccsea
   categories:
   - animal-experimentation
+  - laws-rules
   sections:
   - aw_news
   queries:
@@ -3564,6 +3617,20 @@ keywords_v2:
   sections: []
   queries:
   - animal rights in india
+- id: 7604
+  label: exotic pets in india
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-exotic-pets-in-india
+    q: exotic pets in india
+  categories:
+  - laws-rules
+  sections:
+  - aw_news
 - id: 7853
   label: animalrights.in
   variants: []
@@ -3590,12 +3657,30 @@ keywords_v2:
   label: kukur tihar
   variants: []
   roles:
+  - include
   - category
   lang: en
-  searches: []
+  searches:
+  - feed: gnews-kw-kukur-tihar
+    q: kukur tihar
   categories:
   - community-dogs
-  sections: []
+  sections:
+  - aw_news
+- id: 8203
+  label: kukur tihar 2026
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-kukur-tihar-2026
+    q: kukur tihar 2026
+  categories:
+  - community-dogs
+  sections:
+  - aw_news
 - id: 9605
   label: cow helpline
   variants: []
@@ -3870,6 +3955,20 @@ keywords_v2:
     q: nawabi tails rescue
   categories: []
   sections: []
+- id: 12096
+  label: rabies injection cost
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-rabies-injection-cost
+    q: rabies injection cost
+  categories:
+  - rabies-public-health
+  sections:
+  - aw_news
 - id: 14837
   label: Vishakha Shukla
   variants: []
