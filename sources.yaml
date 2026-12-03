@@ -814,6 +814,7 @@ keywords_v2:
   label: stray dogs
   variants: []
   roles:
+  - include
   - search
   - category
   lang: en
@@ -881,17 +882,6 @@ keywords_v2:
   sections: []
   queries:
   - handwritten letters Supreme Court stray dogs
-- id: 4691
-  label: 29 November post office letters Supreme Court
-  variants: []
-  roles:
-  - press
-  lang: en
-  searches: []
-  categories: []
-  sections: []
-  queries:
-  - 29 November post office letters Supreme Court
 - id: 599
   label: draft lab animal rules
   variants: []
@@ -972,6 +962,20 @@ keywords_v2:
   categories:
   - laws-rules
   sections: []
+- id: 97
+  label: animal birth control rules 2023
+  variants: []
+  roles:
+  - include
+  - category
+  lang: en
+  searches:
+  - feed: gnews-kw-animal-birth-control-rules-2023
+    q: animal birth control rules 2023
+  categories:
+  - animal-birth-control
+  sections:
+  - aw_news
 - id: 131
   label: dog bite
   variants: []
@@ -1051,15 +1055,6 @@ keywords_v2:
   searches: []
   categories:
   - rabies-public-health
-  sections: []
-- id: 262
-  label: bezubaan saathi
-  variants: []
-  roles:
-  - include
-  lang: en
-  searches: []
-  categories: []
   sections: []
 - id: 263
   label: animotel care trust
@@ -1660,6 +1655,17 @@ keywords_v2:
   categories:
   - performing-captive-animals
   sections: []
+- id: 3752
+  label: animal rights
+  variants: []
+  roles:
+  - press
+  lang: en
+  searches: []
+  categories: []
+  sections: []
+  queries:
+  - animal rights
 - id: 3756
   label: pet shop
   variants: []
@@ -1680,18 +1686,6 @@ keywords_v2:
   searches: []
   categories:
   - animal-experimentation
-  sections: []
-- id: 3980
-  label: anti rabies vaccine
-  variants: []
-  roles:
-  - include
-  - search
-  - category
-  lang: en
-  searches: []
-  categories:
-  - rabies-public-health
   sections: []
 - id: 4373
   label: animal experiments
@@ -3548,17 +3542,50 @@ keywords_v2:
     q: organ-on-chip India
   categories: []
   sections: []
-- id: 7246
-  label: animal-free science India
+- id: 7540
+  label: animal rights.in
   variants: []
   roles:
-  - search
+  - press
   lang: en
-  searches:
-  - feed: gnews-kw-animal-free-science-india
-    q: animal-free science India
+  searches: []
   categories: []
   sections: []
+  queries:
+  - animal rights.in
+- id: 7567
+  label: animal rights in india
+  variants: []
+  roles:
+  - press
+  lang: en
+  searches: []
+  categories: []
+  sections: []
+  queries:
+  - animal rights in india
+- id: 7853
+  label: animalrights.in
+  variants: []
+  roles:
+  - press
+  lang: en
+  searches: []
+  categories: []
+  sections: []
+  queries:
+  - animalrights.in
+- id: 7856
+  label: animalright.in
+  variants: []
+  roles:
+  - press
+  lang: en
+  searches: []
+  categories: []
+  sections: []
+  queries:
+  - animalright.in
 - id: 8108
   label: kukur tihar
   variants: []
@@ -3612,17 +3639,6 @@ keywords_v2:
   searches: []
   categories:
   - rabies-public-health
-  sections: []
-- id: 9789
-  label: bai sakarbai dinshaw petit
-  variants:
-  - sakarbai animal hospital
-  - the bai sakarbai
-  roles:
-  - include
-  lang: en
-  searches: []
-  categories: []
   sections: []
 - id: 9790
   label: gokulesh gaushala
@@ -3839,16 +3855,6 @@ keywords_v2:
   variants: []
   roles:
   - exclude
-  lang: en
-  searches: []
-  categories: []
-  sections: []
-- id: 9814
-  label: awbi vacancy
-  variants:
-  - animal welfare board of india vacancy
-  roles:
-  - include
   lang: en
   searches: []
   categories: []
