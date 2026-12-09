@@ -323,7 +323,7 @@
       {
         "name": "aw_ig_followers",
         "label": "Instagram followers",
-        "type": "text",
+        "type": "number",
         "repeats": false,
         "enrich": [
           "ig_followers"
@@ -332,7 +332,7 @@
       {
         "name": "aw_ig_posts",
         "label": "Instagram posts",
-        "type": "text",
+        "type": "number",
         "repeats": false,
         "enrich": [
           "ig_posts"
@@ -371,14 +371,14 @@
       {
         "name": "aw_g_rating",
         "label": "Google rating",
-        "type": "text",
+        "type": "number",
         "repeats": false,
         "enrich": []
       },
       {
         "name": "aw_g_reviews",
         "label": "Google reviews",
-        "type": "text",
+        "type": "number",
         "repeats": false,
         "enrich": []
       },
