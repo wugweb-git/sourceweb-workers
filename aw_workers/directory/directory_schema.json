@@ -258,6 +258,118 @@
         "enrich": []
       },
       {
+        "name": "aw_reg_12a",
+        "label": "12A",
+        "type": "text",
+        "repeats": false,
+        "enrich": [
+          "reg_12a"
+        ]
+      },
+      {
+        "name": "aw_reg_80g",
+        "label": "80G",
+        "type": "text",
+        "repeats": false,
+        "enrich": [
+          "reg_80g"
+        ]
+      },
+      {
+        "name": "aw_darpan_id",
+        "label": "NGO Darpan ID",
+        "type": "text",
+        "repeats": false,
+        "enrich": [
+          "darpan_id"
+        ]
+      },
+      {
+        "name": "aw_fcra",
+        "label": "FCRA",
+        "type": "text",
+        "repeats": false,
+        "enrich": [
+          "fcra"
+        ]
+      },
+      {
+        "name": "aw_awbi_code",
+        "label": "AWBI recognition code",
+        "type": "text",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_awbi_valid",
+        "label": "AWBI valid until",
+        "type": "date_picker",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_reg_authority",
+        "label": "Registration authority",
+        "type": "text",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_reg_act",
+        "label": "Registered under (Act)",
+        "type": "text",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_sectors",
+        "label": "Sectors (NGO Darpan)",
+        "type": "text",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_awbi_recognised",
+        "label": "AWBI recognised on",
+        "type": "date_picker",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_awbi_renewed",
+        "label": "AWBI renewed on",
+        "type": "date_picker",
+        "repeats": false,
+        "enrich": []
+      },
+      {
+        "name": "aw_volunteer_url",
+        "label": "Volunteer link",
+        "type": "url",
+        "repeats": false,
+        "enrich": [
+          "volunteer_url"
+        ]
+      },
+      {
+        "name": "aw_donate_url",
+        "label": "Donate link",
+        "type": "url",
+        "repeats": false,
+        "enrich": [
+          "donate_url"
+        ]
+      },
+      {
+        "name": "aw_registration",
+        "label": "Registration",
+        "type": "text",
+        "repeats": false,
+        "enrich": [
+          "registration"
+        ]
+      },
+      {
         "name": "aw_website",
         "label": "Website",
         "type": "url",
