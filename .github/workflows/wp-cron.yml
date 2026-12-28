@@ -31,7 +31,7 @@ jobs:
       - name: Run wp-cron.php
         id: main
         run: |
-          code=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 90 "https://animalwrites.in/wp-cron.php?aw_tick=$(date +%s)")
+          code=$(curl -4 -sS -o /dev/null -w '%{http_code}' --max-time 90 "https://animalwrites.in/wp-cron.php?aw_tick=$(date +%s)")
           echo "wp-cron.php HTTP $code"
           test "$code" = "200"
       - name: Report the end to the site (Settings → Sourcing → Workers)

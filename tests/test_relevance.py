@@ -164,13 +164,15 @@ import yaml as _yaml  # noqa: E402
 _ROOT = _Path(__file__).resolve().parent.parent
 _YAML = _yaml.safe_load((_ROOT / "sources.yaml").read_text(encoding="utf-8"))
 # The category slugs sources.yaml knows: `category_names` (the site's, phase 1 on; the only ones once the site's phase 4
-# sends no `categories`), else the old `categories` lists.
-_SLUGS = set(_YAML.get("category_names") or _YAML.get("categories") or {})
+# sends no `categories`), else the old `categories` lists. Exclude WordPress's built-in "uncategorized" term.
+_RAW_NAMES = _YAML.get("category_names")
+_SLUGS = set(_RAW_NAMES or _YAML.get("categories") or {}) - {"uncategorized"}
 
 def test_builtin_categories_match_sources_yaml():
     assert set(relevance.CATEGORIES) == _SLUGS
-    if isinstance(_YAML.get("category_names"), dict):
-        assert relevance.CATEGORIES == {k: str(v) for k, v in _YAML["category_names"].items()}
+    if isinstance(_RAW_NAMES, dict):
+        expected = {k: str(v) for k, v in _RAW_NAMES.items() if k != "uncategorized"}
+        assert relevance.CATEGORIES == expected
 
 
 def test_fallback_reads_category_names_then_slugs(tmp_path):
