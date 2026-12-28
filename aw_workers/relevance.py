@@ -74,7 +74,7 @@ def fallback_categories(path: str | Path | None = None) -> dict[str, str]:
         return dict(CATEGORIES)
     names = data.get("category_names")
     if isinstance(names, dict) and names:
-        return {str(k): str(v) for k, v in names.items() if str(k).strip()}
+        return {str(k): str(v) for k, v in names.items() if str(k).strip() and str(k).strip() != "uncategorized"}
     slugs = [str(k) for k in (data.get("categories") or {})]
     if slugs:
         return {k: CATEGORIES.get(k) or k.replace("-", " ").title() for k in slugs}
